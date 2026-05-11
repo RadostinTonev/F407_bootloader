@@ -1,0 +1,8 @@
+../Core/Inc/OTA.h:54:20:jump_to_application	2
+../Core/Inc/OTA.h:123:24:get_frm_updaiting_state	1
+../Core/Inc/OTA.h:134:33:set_frm_updaiting_state	1
+../Core/Inc/OTA.h:143:23:get_frm_state_counter	3
+../Core/Inc/OTA.h:161:33:add_frm_state_counter	3
+../Core/Src/main.c:75:5:main	13
+../Core/Src/main.c:220:6:SystemClock_Config	3
+../Core/Src/main.c:271:6:Error_Handler	1

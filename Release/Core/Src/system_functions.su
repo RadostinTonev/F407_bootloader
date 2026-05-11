@@ -1,0 +1,5 @@
+../Core/Src/system_functions.c:47:9:debug_print	16	static
+../Core/Src/system_functions.c:63:5:stringToInt	12	static
+../Core/Src/system_functions.c:89:10:crc32b	16	static
+../Core/Src/system_functions.c:113:7:memmem	32	static
+../Core/Src/system_functions.c:131:6:hex_to_char	0	static

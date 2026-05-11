@@ -1,0 +1,5 @@
+../Core/Src/OTA.c:17:32:crc32b	48	static
+../Core/Src/OTA.c:42:19:clear_room_for_new_firmware	16	static
+../Core/Src/OTA.c:55:19:write_new_firmware_packet	24	static
+../Core/Src/OTA.c:64:19:read_new_firmware_packet	24	static
+../Core/Src/OTA.c:74:19:write_state	16	static

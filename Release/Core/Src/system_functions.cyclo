@@ -1,0 +1,5 @@
+../Core/Src/system_functions.c:47:9:debug_print	2
+../Core/Src/system_functions.c:63:5:stringToInt	7
+../Core/Src/system_functions.c:89:10:crc32b	3
+../Core/Src/system_functions.c:113:7:memmem	6
+../Core/Src/system_functions.c:131:6:hex_to_char	4

@@ -1,0 +1,9 @@
+../Core/Src/flash.c:11:8:flashSectorSize	3
+../Core/Src/flash.c:23:10:flashSectorStartAddr	2
+../Core/Src/flash.c:35:10:flashSectorEndAddr	1
+../Core/Src/flash.c:41:15:flashSectorAt	2
+../Core/Src/flash.c:58:19:flashCompare	5
+../Core/Src/flash.c:87:9:flashIsEmpty	3
+../Core/Src/flash.c:102:5:flashRead	1
+../Core/Src/flash.c:108:19:flashWrite	6
+../Core/Src/flash.c:182:19:flashErase	2
